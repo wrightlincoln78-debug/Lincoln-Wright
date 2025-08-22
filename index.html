@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Whitening Coach PRO</title>
+  <meta name="theme-color" content="#0a0a0a">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="tooth">🦷</span>
+      <span>Whitening Coach <b>PRO</b></span>
+    </div>
+    <button id="installBtn" hidden>Install</button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1 id="greet">Let's brighten today</h1>
+      <p class="sub">Daily plan, timers, and flavor guidance for Marvis + strips.</p>
+      <div class="streak">
+        <span id="streakNum">0</span>
+        <small>day streak</small>
+      </div>
+    </section>
+
+    <section class="settings card">
+      <h2>Settings</h2>
+      <div class="row">
+        <label>Program start date</label>
+        <input type="date" id="startDate">
+      </div>
+      <div class="row">
+        <label>Sensitivity mode</label>
+        <input type="checkbox" id="sensitivity">
+      </div>
+      <div class="row">
+        <label>Night reminder time</label>
+        <input type="time" id="remTime" value="20:30">
+      </div>
+      <button id="saveBtn">Save</button>
+    </section>
+
+    <section class="card plan">
+      <h2>Morning Routine</h2>
+      <div class="pill">2 minutes</div>
+      <h3 id="morningFlavor">Marvis Classic Strong Mint</h3>
+      <ul class="steps">
+        <li>Soft toothbrush, small circles.</li>
+        <li>Spit, don’t rinse — keep fluoride on.</li>
+      </ul>
+      <button class="cta" id="doneMorning">Mark Morning Done ✅</button>
+    </section>
+
+    <section class="card plan night">
+      <h2>Night Routine</h2>
+      <div class="pill">Most important</div>
+      <ol class="steps">
+        <li>Brush with <b>Marvis Whitening Mint</b>.</li>
+        <li id="stripStep"></li>
+        <li>Rinse with water, wait <b>~30 minutes</b>.</li>
+        <li>Gentle second brush: <b id="gentleFlavor"></b>.</li>
+      </ol>
+
+      <div class="timerWrap">
+        <div class="timer">
+          <div id="countdown">00:30:00</div>
+        </div>
+        <div class="timerButtons">
+          <button id="startTimer" class="cta">Start 30‑min Timer</button>
+          <button id="resetTimer" class="ghost">Reset</button>
+        </div>
+        <p class="timerNote">When the timer ends: do your gentle second brush with the flavor shown above.</p>
+      </div>
+
+      <button class="cta" id="doneNight">Mark Night Done ✅</button>
+    </section>
+
+    <section class="card tips">
+      <h2>Pro Tips</h2>
+      <ul>
+        <li>Avoid coffee/tea/cola and dark sauces for 1 hour after strips.</li>
+        <li>Use a straw for colored drinks.</li>
+        <li>If sensitivity hits: toggle “Sensitivity mode” and skip strips tonight.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="bottombar">
+    <button id="shareBtn" class="ghost">Share Today</button>
+    <a id="icsLink" class="ghost" download="WhiteningCoach.ics">Add Calendar Reminders</a>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

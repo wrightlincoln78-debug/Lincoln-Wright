@@ -1,0 +1,26 @@
+*{box-sizing:border-box}html,body{margin:0;padding:0}
+:root{--bg:#0a0a0a;--fg:#f7f7fb;--muted:#b7b7c6;--card:#121214;--accent:#7cf3d1;--accent2:#77a7ff;--warn:#ffd07a;--shadow:0 10px 30px rgba(0,0,0,.35)}
+@media(prefers-color-scheme:light){:root{--bg:#f7f7fb;--fg:#0b0b0b;--card:#ffffff;--muted:#555;--accent:#00c7a5;--accent2:#4c7dff;--warn:#ffb857;--shadow:0 10px 30px rgba(0,0,0,.08)}}
+html,body{background:radial-gradient(1200px 700px at 20% -10%, rgba(124,243,209,.2), transparent), radial-gradient(1200px 800px at 120% 10%, rgba(119,167,255,.18), transparent), var(--bg);color:var(--fg);font-family:system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif}
+.topbar{position:sticky;top:0;display:flex;justify-content:space-between;align-items:center;padding:14px 18px;background:rgba(0,0,0,.2);backdrop-filter:blur(8px);border-bottom:1px solid rgba(255,255,255,.06);z-index:10}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700}
+.brand .tooth{filter:drop-shadow(0 3px 12px rgba(255,255,255,.3))}
+main{max-width:860px;margin:0 auto;padding:16px}
+.hero{display:flex;align-items:center;justify-content:space-between;gap:12px;background:linear-gradient(135deg, rgba(124,243,209,.18), rgba(119,167,255,.18));border:1px solid rgba(255,255,255,.12);border-radius:18px;padding:18px 16px;box-shadow:var(--shadow);margin:10px 0 16px}
+.hero h1{margin:0;font-size:28px}
+.hero .sub{margin:4px 0 0;color:var(--muted)}
+.streak{display:flex;flex-direction:column;align-items:center;justify-content:center;border-left:1px dashed rgba(255,255,255,.2);padding-left:12px;min-width:92px}
+.streak span{font-size:26px;font-weight:800}
+.card{background:var(--card);border:1px solid rgba(255,255,255,.08);border-radius:16px;padding:16px;margin:12px 0;box-shadow:var(--shadow)}
+h2{margin:0 0 10px}
+.pill{display:inline-block;border:1px solid rgba(255,255,255,.22);border-radius:20px;padding:4px 10px;font-size:12px;color:var(--muted);margin-bottom:4px}
+.plan h3{margin:4px 0 8px;font-size:18px}
+.steps{margin:8px 0 0;line-height:1.6}
+.cta{border:none;background:linear-gradient(135deg, var(--accent), var(--accent2));color:#000;font-weight:800;border-radius:12px;padding:12px 14px;box-shadow:var(--shadow)}
+.ghost{border:1px solid rgba(255,255,255,.22);background:transparent;color:var(--fg);font-weight:700;border-radius:12px;padding:12px 14px}
+.night .timerWrap{margin-top:12px}
+.timer{width:100%;border:1px solid rgba(255,255,255,.12);border-radius:14px;padding:18px;text-align:center;background:linear-gradient(145deg, rgba(255,255,255,.04), rgba(255,255,255,.02))}
+#countdown{font-size:34px;font-weight:900;letter-spacing:1px}
+.timerButtons{display:flex;gap:10px;margin-top:10px}
+.bottombar{position:sticky;bottom:0;display:flex;gap:12px;justify-content:center;background:rgba(0,0,0,.2);backdrop-filter:blur(8px);padding:10px;border-top:1px solid rgba(255,255,255,.06)}
+.tips ul{margin:0;line-height:1.6;color:var(--muted)}
